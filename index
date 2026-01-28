@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dodging RL</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f172a;
+      color: #e5e7eb;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-align: center;
+      padding: 40px;
+      border: 2px solid #38bdf8;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>You’re soft for dodging RL.</h1>
+</body>
+</html>
